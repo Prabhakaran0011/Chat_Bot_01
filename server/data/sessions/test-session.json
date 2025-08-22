@@ -1,0 +1,19 @@
+{
+  "session_id": "test-session",
+  "created_at": "2025-08-22T03:42:10.637438",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is lisinopril used for?",
+      "timestamp": "2025-08-22T03:42:11.055385",
+      "citations": null
+    },
+    {
+      "role": "assistant",
+      "content": "I understand you're asking about drug information, but I don't have access to any uploaded drug documentation at the moment. \n\nTo help you, please:\n1. Upload PDF files containing drug labels or medication information\n2. Ask your question again after the files are processed\n\nPlease note: I can only provide information based on the official drug documentation you upload. For medical advice, always consult with a healthcare professional.",
+      "timestamp": "2025-08-22T03:42:11.055385",
+      "citations": []
+    }
+  ],
+  "file_ids": []
+}
