@@ -1,0 +1,17 @@
+{
+  "file_id": "dbce4ef2-b382-43a9-a37b-009a1faa0657",
+  "filename": "dbce4ef2-b382-43a9-a37b-009a1faa0657_sample_drug_3_amoxicillin.pdf",
+  "file_path": "data/uploads/dbce4ef2-b382-43a9-a37b-009a1faa0657_sample_drug_3_amoxicillin.pdf",
+  "text_chunks": {
+    "1": [
+      "PRESCRIBING INFORMATION Amoxicillin (amoxicillin) DRUG IDENTIFICATION Brand Name: Amoxicillin Generic Name: amoxicillin Strength: 250 mg Dosage Form: Capsules INDICATIONS AND USAGE \u2022 Treatment of infections caused by susceptible strains of bacteria \u2022 Respiratory tract infections \u2022 Urinary tract infections \u2022 Skin and skin structure infections DOSAGE AND ADMINISTRATION \u2022 Adults: 250-500 mg every 8 hours or 500-875 mg every 12 hours \u2022 Children: 20-40 mg/kg/day divided every 8 hours \u2022 Severe infections: Higher doses may be needed CONTRAINDICATIONS \u2022 History of allergic reaction to penicillins \u2022 History of allergic reaction to cephalosporins \u2022 Infectious mononucleosis WARNINGS AND PRECAUTIONS \u2022 Serious hypersensitivity reactions: Can be fatal \u2022 Clostridioides difficile-associated diarrhea: Monitor for symptoms \u2022 Development of drug-resistant bacteria: Use only when indicated \u2022 Superinfection: May result in overgrowth of non-susceptible organisms ADVERSE REACTIONS Most common adverse reactions include: \u2022 Diarrhea (9%)."
+    ],
+    "2": [
+      "\u2022 Nausea (3%) \u2022 Vomiting (1%) \u2022 Rash (3%) \u2022 Urticaria (1%) DRUG INTERACTIONS \u2022 Probenecid: Increases amoxicillin blood levels \u2022 Oral contraceptives: May reduce effectiveness \u2022 Warfarin: May enhance anticoagulant effect \u2022 Methotrexate: May increase methotrexate toxicity USE IN SPECIFIC POPULATIONS Pregnancy: Category B. Reproduction studies show no evidence of harm to fetus. Nursing Mothers: Excreted in human milk. Use with caution in nursing mothers.",
+      "Pediatric Use: Safety and effectiveness established in pediatric patients. Geriatric Use: No overall differences in safety or effectiveness observed. OVERDOSAGE Symptoms may include nausea, vomiting, and diarrhea. Treatment is supportive."
+    ]
+  },
+  "processed_at": "2025-08-22T10:32:04.152879",
+  "pages": 2,
+  "chunks": 3
+}

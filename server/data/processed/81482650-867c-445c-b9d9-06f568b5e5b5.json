@@ -1,0 +1,19 @@
+{
+  "file_id": "81482650-867c-445c-b9d9-06f568b5e5b5",
+  "filename": "81482650-867c-445c-b9d9-06f568b5e5b5_sample_drug_1_lisinopril.pdf",
+  "file_path": "data/uploads/81482650-867c-445c-b9d9-06f568b5e5b5_sample_drug_1_lisinopril.pdf",
+  "text_chunks": {
+    "1": [
+      "PRESCRIBING INFORMATION Lisinopril (lisinopril) DRUG IDENTIFICATION Brand Name: Lisinopril Generic Name: lisinopril Strength: 10 mg Dosage Form: Tablets INDICATIONS AND USAGE \u2022 Treatment of hypertension in adults and pediatric patients 6 years of age and older \u2022 Treatment of heart failure \u2022 Treatment of acute myocardial infarction DOSAGE AND ADMINISTRATION \u2022 Hypertension: Initial dose 10 mg once daily. Maintenance dose 20-40 mg once daily. \u2022 Heart failure: Initial dose 5 mg once daily.",
+      "Target dose 20-35 mg once daily. \u2022 Post-MI: Initial dose 5 mg within 24 hours, then 5 mg after 24 hours, then 10 mg daily.",
+      "CONTRAINDICATIONS \u2022 History of angioedema related to previous ACE inhibitor treatment \u2022 Hereditary or idiopathic angioedema \u2022 Co-administration with aliskiren in patients with diabetes WARNINGS AND PRECAUTIONS \u2022 Angioedema: Can occur at any time during treatment \u2022 Hypotension: Monitor blood pressure especially after initial dose \u2022 Hyperkalemia: Monitor serum potassium levels \u2022 Renal impairment: Monitor kidney function ADVERSE REACTIONS Most common adverse reactions include: \u2022 Dizziness (12%) \u2022 Headache (6%)."
+    ],
+    "2": [
+      "\u2022 Fatigue (3%) \u2022 Diarrhea (3%) \u2022 Cough (2%) DRUG INTERACTIONS \u2022 Potassium supplements: Increased risk of hyperkalemia \u2022 NSAIDs: May reduce antihypertensive effect \u2022 Lithium: Increased lithium levels and toxicity \u2022 Diuretics: Enhanced hypotensive effect USE IN SPECIFIC POPULATIONS Pregnancy: Category D. Can cause fetal harm when administered to pregnant women. Nursing Mothers: Excreted in human milk. Caution should be exercised.",
+      "Pediatric Use: Safety and effectiveness established in patients 6 years and older. Geriatric Use: No overall differences in safety or effectiveness observed. OVERDOSAGE Most likely manifestation is hypotension. Treatment is supportive. Hemodialysis may be considered."
+    ]
+  },
+  "processed_at": "2025-08-22T10:32:04.043607",
+  "pages": 2,
+  "chunks": 5
+}

@@ -1,0 +1,30 @@
+{
+  "b95f3dab-3c6a-4dc0-84d2-e82c9ff36352": {
+    "filename": "b95f3dab-3c6a-4dc0-84d2-e82c9ff36352_sample_drug_2_metformin_hydrochloride.pdf",
+    "file_path": "data/uploads/b95f3dab-3c6a-4dc0-84d2-e82c9ff36352_sample_drug_2_metformin_hydrochloride.pdf",
+    "processed_at": "2025-08-22T10:32:03.904973",
+    "pages": 2,
+    "chunks": 3
+  },
+  "81482650-867c-445c-b9d9-06f568b5e5b5": {
+    "filename": "81482650-867c-445c-b9d9-06f568b5e5b5_sample_drug_1_lisinopril.pdf",
+    "file_path": "data/uploads/81482650-867c-445c-b9d9-06f568b5e5b5_sample_drug_1_lisinopril.pdf",
+    "processed_at": "2025-08-22T10:32:04.043607",
+    "pages": 2,
+    "chunks": 5
+  },
+  "dbce4ef2-b382-43a9-a37b-009a1faa0657": {
+    "filename": "dbce4ef2-b382-43a9-a37b-009a1faa0657_sample_drug_3_amoxicillin.pdf",
+    "file_path": "data/uploads/dbce4ef2-b382-43a9-a37b-009a1faa0657_sample_drug_3_amoxicillin.pdf",
+    "processed_at": "2025-08-22T10:32:04.152879",
+    "pages": 2,
+    "chunks": 3
+  },
+  "2dba450e-717f-462b-b53a-8e9ddd3f5a54": {
+    "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+    "file_path": "data/uploads/2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+    "processed_at": "2025-08-22T10:43:53.852965",
+    "pages": 89,
+    "chunks": 480
+  }
+}

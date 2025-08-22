@@ -1,0 +1,55 @@
+{
+  "session_id": "ac0f1721-f327-444f-ba7a-09e234e580f7",
+  "created_at": "2025-08-22T17:00:15.435329",
+  "messages": [
+    {
+      "role": "user",
+      "content": "sick",
+      "timestamp": "2025-08-22T17:00:17.690143",
+      "citations": null
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the uploaded drug documentation, I found the following relevant information:\n\n1. From 2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf, page 2:\n   (6.1) \u2022 Atopic dermatitis: Adverse reactions (\u2265 1%) are: upper respiratory tract infections, acne, herpes simplex, headache, blood creatine phosphokinase increased, cough, hypersensitivity, folliculitis, nausea, abdominal pain, pyrexia, increased weight, herpes zoster, influenza, fatigue, neutropeni...\n\n2. From 2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf, page 2:\n   (5.11) ADVERSE REACTIONS \u2022 Rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis, and non- radiographic axial spondyloarthritis: Adverse reactions (\u2265 1%) were: upper respiratory tract infections, herpes zoster, herpes simplex, bronchitis, nausea, cough, pyrexia, acne, and headache. (6.1)...\n\n3. From 2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf, page 78:\n   o think you have an infection or have symptoms of an infection such as: \uf0b7 fever, sweating, or chills \uf0b7 muscle aches \uf0b7 cough \uf0b7 shortness of breath \uf0b7 feeling tired \uf0b7 weight loss \uf0b7 warm, red, or painful skin or sores on your body \uf0b7 blood in your phlegm \uf0b7 diarrhea or stomach pain \uf0b7 burning when you urin...\n\nPlease note: This information is extracted from the uploaded drug documentation. For complete details, refer to the full document. Always consult with a healthcare professional for medical advice and decisions.",
+      "timestamp": "2025-08-22T17:00:17.690143",
+      "citations": [
+        {
+          "page": 2,
+          "text": "(6.1) \u2022 Atopic dermatitis: Adverse reactions (\u2265 1%) are: upper respiratory tract infections, acne, herpes simplex, headache, blood creatine phosphokinase increased, cough, hypersensitivity, folliculit...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.2681712210178375
+        },
+        {
+          "page": 2,
+          "text": "(5.11) ADVERSE REACTIONS \u2022 Rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis, and non- radiographic axial spondyloarthritis: Adverse reactions (\u2265 1%) were: upper respiratory tract infe...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.2513551712036133
+        },
+        {
+          "page": 78,
+          "text": "o think you have an infection or have symptoms of an infection such as: \uf0b7 fever, sweating, or chills \uf0b7 muscle aches \uf0b7 cough \uf0b7 shortness of breath \uf0b7 feeling tired \uf0b7 weight loss \uf0b7 warm, red, or painful ...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.23740199208259583
+        },
+        {
+          "page": 23,
+          "text": "Table 5: Adverse Reactions Reported in \u2265 1% of Patients with Atopic Dermatitis Treated with RINVOQ 15 mg or 30 mg Adverse Reaction Placebo RINVOQ 15 mg RINVOQ 30 mg N = 902 (%) N = 899 (%) N = 906 (%)...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.2358667403459549
+        },
+        {
+          "page": 82,
+          "text": "\uf0b7 acne \uf0b7 herpes simplex virus infections, including cold sores \uf0b7 tiredness \uf0b7 cough \uf0b7 increased liver enzyme levels \uf0b7 low number of red blood cells (anemia) \uf0b7 low number of white blood cells (neutropen...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.23534658551216125
+        }
+      ]
+    }
+  ],
+  "file_ids": []
+}

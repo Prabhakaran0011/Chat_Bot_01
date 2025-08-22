@@ -1,0 +1,67 @@
+{
+  "session_id": "675635f0-fcd2-460a-86ce-c9cf339e8612",
+  "created_at": "2025-08-22T10:28:54.848381",
+  "messages": [
+    {
+      "role": "user",
+      "content": "dolo 650",
+      "timestamp": "2025-08-22T10:28:56.576744",
+      "citations": null
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the uploaded drug documentation, I found the following relevant information:\n\n1. From f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf, page 1:\n   PRESCRIBING INFORMATION Lisinopril (lisinopril) DRUG IDENTIFICATION Brand Name: Lisinopril Generic Name: lisinopril Strength: 10 mg Dosage Form: Tablets INDICATIONS AND USAGE \u2022 Treatment of hypertension in adults and pediatric patients 6 years of age and older \u2022 Treatment of heart failure \u2022 Treatmen...\n\n2. From f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf, page 1:\n   Target dose 20-35 mg once daily. \u2022 Post-MI: Initial dose 5 mg within 24 hours, then 5 mg after 24 hours, then 10 mg daily.\n\n3. From f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf, page 2:\n   Pediatric Use: Safety and effectiveness established in patients 6 years and older. Geriatric Use: No overall differences in safety or effectiveness observed. OVERDOSAGE Most likely manifestation is hypotension. Treatment is supportive. Hemodialysis may be considered.\n\nPlease note: This information is extracted from the uploaded drug documentation. For complete details, refer to the full document. Always consult with a healthcare professional for medical advice and decisions.",
+      "timestamp": "2025-08-22T10:28:56.576744",
+      "citations": [
+        {
+          "page": 1,
+          "text": "PRESCRIBING INFORMATION Lisinopril (lisinopril) DRUG IDENTIFICATION Brand Name: Lisinopril Generic Name: lisinopril Strength: 10 mg Dosage Form: Tablets INDICATIONS AND USAGE \u2022 Treatment of hypertensi...",
+          "file_id": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac",
+          "filename": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf",
+          "confidence": 0.09728655219078064
+        },
+        {
+          "page": 1,
+          "text": "Target dose 20-35 mg once daily. \u2022 Post-MI: Initial dose 5 mg within 24 hours, then 5 mg after 24 hours, then 10 mg daily.",
+          "file_id": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac",
+          "filename": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf",
+          "confidence": 0.08866515755653381
+        },
+        {
+          "page": 2,
+          "text": "Pediatric Use: Safety and effectiveness established in patients 6 years and older. Geriatric Use: No overall differences in safety or effectiveness observed. OVERDOSAGE Most likely manifestation is hy...",
+          "file_id": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac",
+          "filename": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf",
+          "confidence": 0.05895593762397766
+        },
+        {
+          "page": 1,
+          "text": "CONTRAINDICATIONS \u2022 History of angioedema related to previous ACE inhibitor treatment \u2022 Hereditary or idiopathic angioedema \u2022 Co-administration with aliskiren in patients with diabetes WARNINGS AND PR...",
+          "file_id": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac",
+          "filename": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf",
+          "confidence": -0.04342298582196236
+        },
+        {
+          "page": 2,
+          "text": "\u2022 Fatigue (3%) \u2022 Diarrhea (3%) \u2022 Cough (2%) DRUG INTERACTIONS \u2022 Potassium supplements: Increased risk of hyperkalemia \u2022 NSAIDs: May reduce antihypertensive effect \u2022 Lithium: Increased lithium levels a...",
+          "file_id": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac",
+          "filename": "f349b3b3-ae1e-4c27-bbd3-4bad67617cac_sample_drug_1_lisinopril.pdf",
+          "confidence": -0.06699644774198532
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Lisinopril",
+      "timestamp": "2025-08-22T10:32:53.479481",
+      "citations": null
+    },
+    {
+      "role": "assistant",
+      "content": "I understand you're asking about drug information, but I don't have access to any uploaded drug documentation at the moment. \n\nTo help you, please:\n1. Upload PDF files containing drug labels or medication information\n2. Ask your question again after the files are processed\n\nPlease note: I can only provide information based on the official drug documentation you upload. For medical advice, always consult with a healthcare professional.",
+      "timestamp": "2025-08-22T10:32:53.479481",
+      "citations": []
+    }
+  ],
+  "file_ids": []
+}

@@ -1,0 +1,17 @@
+{
+  "file_id": "b95f3dab-3c6a-4dc0-84d2-e82c9ff36352",
+  "filename": "b95f3dab-3c6a-4dc0-84d2-e82c9ff36352_sample_drug_2_metformin_hydrochloride.pdf",
+  "file_path": "data/uploads/b95f3dab-3c6a-4dc0-84d2-e82c9ff36352_sample_drug_2_metformin_hydrochloride.pdf",
+  "text_chunks": {
+    "1": [
+      "PRESCRIBING INFORMATION Metformin HCl (metformin hydrochloride) DRUG IDENTIFICATION Brand Name: Metformin HCl Generic Name: metformin hydrochloride Strength: 500 mg Dosage Form: Extended-Release Tablets INDICATIONS AND USAGE \u2022 Treatment of type 2 diabetes mellitus as an adjunct to diet and exercise \u2022 May be used as monotherapy or in combination with other antidiabetic agents DOSAGE AND ADMINISTRATION \u2022 Initial dose: 500 mg once daily with evening meal \u2022 Maintenance dose: 1500-2000 mg once daily with evening meal \u2022 Maximum dose: 2000 mg once daily CONTRAINDICATIONS \u2022 Severe renal impairment (eGFR below 30 mL/min/1.73 m\u00b2) \u2022 Acute or chronic metabolic acidosis \u2022 History of lactic acidosis \u2022 Hypersensitivity to metformin WARNINGS AND PRECAUTIONS \u2022 Lactic acidosis: Rare but serious complication \u2022 Renal function: Monitor before and during treatment \u2022 Vitamin B12 deficiency: Long-term use may decrease B12 levels \u2022 Radiologic studies: Discontinue before iodinated contrast procedures ADVERSE REACTIONS Most common adverse reactions include: \u2022 Diarrhea (53%) \u2022 Nausea/vomiting (26%)."
+    ],
+    "2": [
+      "\u2022 Flatulence (12%) \u2022 Abdominal discomfort (7%) \u2022 Indigestion (7%) \u2022 Asthenia (9%) \u2022 Headache (6%) DRUG INTERACTIONS \u2022 Alcohol: Increases risk of lactic acidosis \u2022 Iodinated contrast: May cause acute kidney injury \u2022 Carbonic anhydrase inhibitors: May increase risk of lactic acidosis \u2022 Insulin/sulfonylureas: May increase risk of hypoglycemia USE IN SPECIFIC POPULATIONS Pregnancy: Category B. No adequate and well-controlled studies in pregnant women. Nursing Mothers: Excreted in human milk.",
+      "Consider discontinuing nursing or drug. Pediatric Use: Safety and effectiveness established in patients 10 years and older. Geriatric Use: Use with caution due to potential for decreased renal function. OVERDOSAGE Lactic acidosis has occurred. Hemodialysis may be useful for removal of accumulated drug."
+    ]
+  },
+  "processed_at": "2025-08-22T10:32:03.904973",
+  "pages": 2,
+  "chunks": 3
+}

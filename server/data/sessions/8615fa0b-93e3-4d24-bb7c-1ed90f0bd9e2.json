@@ -1,0 +1,55 @@
+{
+  "session_id": "8615fa0b-93e3-4d24-bb7c-1ed90f0bd9e2",
+  "created_at": "2025-08-22T10:45:10.354740",
+  "messages": [
+    {
+      "role": "user",
+      "content": "RINVOQ",
+      "timestamp": "2025-08-22T10:45:11.429464",
+      "citations": null
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the uploaded drug documentation, I found the following relevant information:\n\n1. From 2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf, page 5:\n   1 INDICATIONS AND USAGE 1.1 Rheumatoid Arthritis RINVOQ\u00ae is indicated for the treatment of adults with moderately to severely active rheumatoid arthritis who have had an inadequate response or intolerance to one or more TNF blockers. \uf0b7 Limitations of Use: RINVOQ is not recommended for use in combina...\n\n2. From 2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf, page 36:\n   RINVOQ 30 mg extended-release tablets for oral administration are red, biconvex oblong, with dimensions of 14 x 8 mm, and debossed with \u2018a30\u2019 on one side. Each tablet contains the following inactive ingredients: colloidal silicon dioxide, hypromellose, iron oxide red,.\n\n3. From 2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf, page 79:\n   What is RINVOQ/RINVOQ LQ? RINVOQ/RINVOQ LQ is a prescription medicine that is a Janus kinase (JAK) inhibitor. \u2022 RINVOQ is used to treat adults with moderate to severe rheumatoid arthritis when 1 or more medicines called tumor necrosis factor (TNF) blockers have been used, and did not work well or co...\n\nPlease note: This information is extracted from the uploaded drug documentation. For complete details, refer to the full document. Always consult with a healthcare professional for medical advice and decisions.",
+      "timestamp": "2025-08-22T10:45:11.429464",
+      "citations": [
+        {
+          "page": 5,
+          "text": "1 INDICATIONS AND USAGE 1.1 Rheumatoid Arthritis RINVOQ\u00ae is indicated for the treatment of adults with moderately to severely active rheumatoid arthritis who have had an inadequate response or intoler...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.5934901237487793
+        },
+        {
+          "page": 36,
+          "text": "RINVOQ 30 mg extended-release tablets for oral administration are red, biconvex oblong, with dimensions of 14 x 8 mm, and debossed with \u2018a30\u2019 on one side. Each tablet contains the following inactive i...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.5923801064491272
+        },
+        {
+          "page": 79,
+          "text": "What is RINVOQ/RINVOQ LQ? RINVOQ/RINVOQ LQ is a prescription medicine that is a Janus kinase (JAK) inhibitor. \u2022 RINVOQ is used to treat adults with moderate to severe rheumatoid arthritis when 1 or mo...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.580755889415741
+        },
+        {
+          "page": 27,
+          "text": "Adverse reactions reported in \u22652% of patients treated with RINVOQ and at a higher rate than placebo in the induction and maintenance studies are shown in Tables 8 and 9, respectively.",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.5758416056632996
+        },
+        {
+          "page": 4,
+          "text": "FULL PRESCRIBING INFORMATION WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS, and THROMBOSIS SERIOUS INFECTIONS Patients treated with RINVOQ/RINVOQ LQ are at in...",
+          "file_id": "2dba450e-717f-462b-b53a-8e9ddd3f5a54",
+          "filename": "2dba450e-717f-462b-b53a-8e9ddd3f5a54_Drug.pdf",
+          "confidence": 0.5740333795547485
+        }
+      ]
+    }
+  ],
+  "file_ids": []
+}
